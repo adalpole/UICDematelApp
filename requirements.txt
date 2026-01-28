@@ -1,0 +1,9 @@
+streamlit==1.42.2
+streamlit-authenticator==0.4.2
+numpy==1.26.4
+pandas==2.2.2
+matplotlib==3.10.1
+scipy
+pyyaml==6.0.2
+networkx==3.2.1
+pillow==10.2.0

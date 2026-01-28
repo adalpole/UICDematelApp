@@ -1,0 +1,62 @@
+credentials: 
+  usernames: 
+    adalberto.polenghi: 
+      email: adalberto.polenghi@polimi.it
+      name: Adalberto Polenghi
+      password: '$2b$12$kSLi2HWod8H2kw.EyJdmzeNgKeIujNkUTAp6O8aBsOiOTVvJ.z35.'
+    irene.roda: 
+      email: irene.roda@polimi.it
+      name: Irene Roda
+      password: '$2b$12$O/iK7qbcWJ3jhWBtkJRT9ea3PRnuvau0uSfeYNz7iHUlswXecgmeq'
+    sofia.zappa: 
+      email: sofia.zappa@polimi.it
+      name: Sofia Zappa
+      password: '$2b$12$zXs3LFtDXZFkprvu3RrMWepFOH8rfFJAIT2m3Rp.LF622V4phSHCi'
+    ADIF: 
+      email: none
+      name: ADIF (Spain)
+      password: '$2b$12$78KjYTIzLcnCVOhFDUWcWuQkj7UX6p4Ta//RBXQRWyLO35degdvgO'
+    FTIA: 
+      email: none
+      name: Finnish Transport Infrastructure Agency (Finland)
+      password: '$2b$12$M7ILVUw76KYPJ7SEuK0WPuNmTKH9rH90wRMhc78VUVEcEcVLcOdu6'
+    IR: 
+      email: none
+      name: Irish Rail (Ireland)
+      password: '$2b$12$P4wTk9yR6QhkiQD4NhFcXeQEHRJSVyLsnUDy.ZNqL8rBo1BuoQ74K'
+    IP: 
+      email: none
+      name: Infraestructuras de Portugal (Portugal)
+      password: '$2b$12$dBTkxOeQeUW3m9QKyRkoEeCj1P53lVXnN5yryCWqbe.1zBGUSBadK'
+    NR: 
+      email: none
+      name: NetworkRail (United Kingdom)
+      password: '$2b$12$hHBHfywjRt3.sNYT0Jz3futMFNGOOJzCmXlgIDhbPCB9sqfqabOzW'
+    OBB: 
+      email: none
+      name: OBB (Austria)
+      password: '$2b$12$8lmq4ZCGe0CTly6Dc88V6OOWv9RTgigVMsl5QEjPJO3MmbuxuAq.W'
+    RFI: 
+      email: none
+      name: Rete Ferroviaria Italiana (Italy)
+      password: '$2b$12$atfLUVXok0uZjwpe0OefqOkC9sL9jrkSLEBbyRkiI43uYuZR1bawq'
+    SBB: 
+      email: none
+      name: SBB CFF FFS (Switzerland)
+      password: '$2b$12$eWzBf/cst60lN0BEB8KmtuNhfz5.iiOCDQYlsGI1F9B/XQ97d.y/m'
+    SNCF: 
+      email: none
+      name: SNCF (France)
+      password: '$2b$12$1x8yviov7TmD6DXV4vDU6.B0X.vfyDU0iBzAyiAoCpFLwK7DIuyXy'
+    TV: 
+      email: none
+      name: Trafikverket (Sweden)
+      password: '$2b$12$LXGg7cYaYUfJak6hCt7hb.WvrkVQw.0uesOF.hYVKFQSi22s3bb6y'
+    UIC: 
+      email: none
+      name: UIC (International Union of Railways)
+      password: '$2b$12$85TN4EXLbzNqekAY7gbp7uLeApHfeUBXk0fYVl3pGJmnrizH1Hgya'
+cookie: 
+  name: streamlit_auth
+  key: "jdf7483ur3h8fhsd7fh93rhf928fh"
+  expiry_days: 1
